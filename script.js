@@ -66,9 +66,6 @@ window.addEventListener('resize', () => {
 
 });
 
-// console.log('JS loaded');
-// console.log(typeof Swiper);
-
 if (window.innerWidth < 768) {
 
     new Swiper('.brands-slider', {
